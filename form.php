@@ -29,5 +29,10 @@ if (isset($_GET['nama']) && isset($_GET['alamat'])) {
         <input type="text" name="alamat" placeholder="Masukkan alamat"><br>
         <input type="submit" value="Submit">
     </form>
+
+    <?php if ($nama || $alamat): ?>
+        <p><b>Nama:</b> <?php echo htmlspecialchars($nama); ?></p>
+        <p><b>Alamat:</b> <?php echo htmlspecialchars($alamat); ?></p>
+    <?php endif; ?>
 </body>
 </html>
