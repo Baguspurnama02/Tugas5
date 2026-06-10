@@ -1,0 +1,8 @@
+CREATE DATABASE pertemuan_5;
+USE pertemuan_5;
+
+CREATE TABLE biodata (
+    id INT(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    nama VARCHAR(100),
+    alamat VARCHAR(100)
+) ENGINE=INNODB;
